@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.ekalvinod_dot.twa",
-        "sha256_cert_fingerprints": ["82:6E:6A:06:B6:56:93:8A:3D:A4:24:70:53:BD:CA:54:65:12:B3:A0:B2:69:A2:1E:01:B7:7D:33:2C:7E:5E:29"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ekalvinod_dot.twa",
+      "sha256_cert_fingerprints": [
+        "17:14:63:83:4D:8E:DE:55:85:7D:9A:2E:DB:30:5E:B0:44:15:64:7E:EF:9E:04:60:25:82:6F:ED:BB:89:8F:C4",
+        "82:6E:6A:06:B6:56:93:8A:3D:A4:24:70:53:BD:CA:54:65:12:B3:A0:B2:69:A2:1E:01:B7:7D:33:2C:7E:5E:29"
+      ]
+    }
+  }
+]
